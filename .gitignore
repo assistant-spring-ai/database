@@ -1,0 +1,14 @@
+# Credenciales locales
+.env
+
+# IDE
+.idea/
+*.iml
+
+# Documentos fuente (PDF reales sin publicar): no se versionan
+docs/expedientes/
+docs/patentes-no-publicadas/
+
+# Sistema
+.DS_Store
+*.log
