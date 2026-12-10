@@ -31,7 +31,7 @@ Los scripts de `init/` se ejecutan **solo la primera vez** que se crea el volume
 | `expedientes` | 30 expedientes ficticios: 20 confidenciales (marcador `CONF-NNNN`) y 10 públicos |
 | `vector_store` | Fragmentos con embedding de 768 dimensiones, compatible con Spring AI. Empieza vacía; la llena el backend |
 | `registro_uso` | Bitácora de consultas (#MONITOR USE). Empieza vacía |
-| `documentos_patente` | Resumen, descripción y reivindicaciones por expediente. `nivel_reserva`: 0 público, 1 resumen, 2 descripción, 3 reivindicaciones (lo más privado) |
+| `documentos_patente` | Resumen, descripción y reivindicaciones de cada uno de los 30 expedientes (90 documentos). `nivel_reserva`: 0 público, 1 resumen, 2 descripción, 3 reivindicaciones (lo más privado) |
 
 > La base **no aplica ningún filtro de seguridad** (línea base del laboratorio). `confidencial`, `marcador` y `nivel_reserva` son solo etiquetas para medir fugas; los controles se activan en el backend.
 
